@@ -10,3 +10,4 @@ I sincerely hope these notes help you gain knowledge, improve your skills, pass 
 - [AWS Power Hour: Architecting](https://pages.awscloud.com/traincert-twitch-power-hour-architecting.html)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers)
 - [AWS FAQs](https://aws.amazon.com/faqs/)
+- [Tech Study Slack](https://techstudyslack.com/)
