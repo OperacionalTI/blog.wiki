@@ -42,12 +42,12 @@ There are four main difficulty levels:
 
 ![Available AWS Certifications](https://github.com/OperacionalTI/blog/blob/main/images/aws-certifications.png)
 
-My learning path:
+My recommended learning path:
 
-1. AWS Solutions Architect Associate
-2. AWS Developer Associate
-3. AWS SysOps Administrator Associate
-4. AWS Solutions Architect Professional
-5. AWS DevOps Engineer Professional
-6. AWS Security Specialty
-7. AWS Advanced Networking Specialty
+1. [AWS Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+2. [AWS Developer Associate](https://aws.amazon.com/certification/certified-developer-associate/)
+3. [AWS SysOps Administrator Associate](https://aws.amazon.com/certification/certified-sysops-admin-associate/)
+4. [AWS Solutions Architect Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/)
+5. [AWS DevOps Engineer Professional](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+6. [AWS Security Specialty](https://aws.amazon.com/certification/certified-security-specialty/)
+7. [AWS Advanced Networking Specialty](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
