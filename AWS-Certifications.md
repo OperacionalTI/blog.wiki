@@ -1,1 +1,0 @@
-![Available AWS Certifications](https://github.com/OperacionalTI/blog/blob/main/images/aws-certifications.png)
