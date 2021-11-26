@@ -13,6 +13,41 @@ I sincerely hope these notes help you gain knowledge, improve your skills, pass 
 - [AWS FAQs](https://aws.amazon.com/faqs/)
 - [Tech Study Slack](https://techstudyslack.com/)
 
-## AWS Certificatons
+## AWS Certifications
+
+There are four main difficulty levels:
+
+1. **Foundational**: fundamental AWS Cloud and industry knowledge.
+
+    - [Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+
+2. **Associate**: experience solving problems and implementing solutions using AWS.
+  
+    - [Architect](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+    - [Developer](https://aws.amazon.com/certification/certified-developer-associate/)
+    - [SysOps](https://aws.amazon.com/certification/certified-sysops-admin-associate/)
+
+3. **Professional**: design, operate and troubleshoot solutions using AWS.
+
+    - [Architect](https://aws.amazon.com/certification/certified-solutions-architect-professional/)
+    - [DevOps](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
+4. **Specialty**: technical experience in the domain specified in the exam.
+
+    - [Security](https://aws.amazon.com/certification/certified-security-specialty/)
+    - [Advanced Networking](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
+    - [Database](https://aws.amazon.com/certification/certified-database-specialty/)
+    - [Data Analytics](https://aws.amazon.com/certification/certified-data-analytics-specialty/)
+    - [Machine Learning](https://aws.amazon.com/certification/certified-machine-learning-specialty/)
 
 ![Available AWS Certifications](https://github.com/OperacionalTI/blog/blob/main/images/aws-certifications.png)
+
+My learning path:
+
+1. AWS Solutions Architect Associate
+2. AWS Developer Associate
+3. AWS SysOps Administrator Associate
+4. AWS Solutions Architect Professional
+5. AWS DevOps Engineer Professional
+6. AWS Security Specialty
+7. AWS Advanced Networking Specialty
