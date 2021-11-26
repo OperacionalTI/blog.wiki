@@ -11,3 +11,7 @@ I sincerely hope these notes help you gain knowledge, improve your skills, pass 
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers)
 - [AWS FAQs](https://aws.amazon.com/faqs/)
 - [Tech Study Slack](https://techstudyslack.com/)
+
+## AWS Certificatons
+
+![Available AWS Certifications](https://github.com/OperacionalTI/blog/blob/main/images/aws-certifications.png)
