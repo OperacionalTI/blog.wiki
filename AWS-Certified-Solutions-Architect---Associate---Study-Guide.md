@@ -1,6 +1,6 @@
 I sincerely hope these notes help you gain knowledge, improve your skills, pass the certification exam or whatever your goal is, as much as they help me.
 
-## Resources
+# Resources
 
 - [AWS Certification](https://aws.amazon.com/certification/)
 - [AWS Certified Solutions Architect - Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
@@ -13,7 +13,7 @@ I sincerely hope these notes help you gain knowledge, improve your skills, pass 
 - [AWS FAQs](https://aws.amazon.com/faqs/)
 - [Tech Study Slack](https://techstudyslack.com/)
 
-## AWS Certifications
+# AWS Certifications
 
 There are four main difficulty levels:
 
@@ -51,3 +51,21 @@ My recommended learning path:
 5. [AWS DevOps Engineer Professional](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 6. [AWS Security Specialty](https://aws.amazon.com/certification/certified-security-specialty/)
 7. [AWS Advanced Networking Specialty](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
+
+# AWS Accounts
+
+AWS Account is a container for **identities** and **resources**. When creating a new AWS Account:
+
+- It requires you to provide a **unique e-mail** address (but you can use +aliases, like you+aws1@mail.com, you+aws2@mail.com, ..)
+- It's also required a *credit card number**.
+
+The credit card is used for you to pay for any billable resource launched into your account. On AWS you pay for what you consume, a.k.a pay as you go. So, if you use a billable service for two minutes, than you pay for two minutes of that service.
+AWS have several of its services offered under free tier, so if you don't consume those services more than it's allowed by their free tiers, you won't be charged.
+
+The e-mail address is used to create a special kind of identity known as **account root user**. This account can't be restricted and has access to every resource and can perform any action on them inside your account. AWS has the **Identity and Access Management - IAM** service, that can be used to create **users**, **groups**, and **roles** with _FULL_ or _LIMITED_ permissions.
+
+It's not possible to access resources or identities on other accounts from your account, unless it's allowed on those other accounts. It's also not possible for other identities to access your account, unless you permit it.
+
+You should avoid at all cost to use the account root user and it's recommended to use separate accounts for separate environments, like DEV, STAGE, PROD, or even teams, products, or clients.
+
+> A system can operate from inside one AWS account, but a system could also operate on many AWS accounts.
