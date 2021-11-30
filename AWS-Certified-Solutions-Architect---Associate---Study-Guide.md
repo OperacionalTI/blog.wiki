@@ -68,4 +68,7 @@ It's not possible to access resources or identities on other accounts from your 
 
 You should avoid at all cost to use the account root user and it's recommended to use separate accounts for separate environments, like DEV, STAGE, PROD, or even teams, products, or clients.
 
+Don't forget to set a MFA - Multi Factor Authentication for the account root user and also for any new user created on IAM.
+It's also recommended to create a billing alarm, setting contact billing information and also the billing alarm on Cloud Watch.
+
 > A system can operate from inside one AWS account, but a system could also operate on many AWS accounts.
